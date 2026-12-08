@@ -56,6 +56,8 @@
     '🍬': 'chocolate', '🎤': 'speech', '🏞': 'tree', '☕': 'coffee',
     '📎': 'building', '🔷': 'gem', '💇': 'palette', '🕷': 'hero',
     '💻': 'controller', '🎼': 'guitar',
+    // days 65-67
+    '🚙': 'car', '✏': 'book', '💡': 'bolt',
   };
   function icon(name, dir = 'assets/icons/') {
     return `<img class="icon" src="${dir}${name}.png" alt="">`;
