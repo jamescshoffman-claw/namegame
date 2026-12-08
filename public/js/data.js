@@ -4453,9 +4453,45 @@ const GameData = (() => {
     ['rappers', 'nationalparks', 'coffeetea'],          // day 62 — Nov 1
     ['theoffice', 'shapes', 'hairstyles'],              // day 63 — Nov 2
     ['spiderman', 'programminglanguages', 'musicals'],  // day 64 — Nov 3
-    ['christmassongs', 'worldcities', 'toys'],          // day 65 — Nov 4
-    ['actors', 'carmodels', 'officesupplies'],          // day 66 — Nov 5
-    ['disneycharacters', 'inventions', 'jewelry'],      // day 67 — Nov 6
+    // Days 65-98 ran out of schedule and repeated earlier days; written
+    // out here as players saw them so these days keep their stats keys.
+    ['fruits', 'fastfood', 'countriesS'],  // day 65 — Nov 4 (repeat of day 1)
+    ['mammals', 'sports', 'colors'],  // day 66 — Nov 5 (repeat of day 2)
+    ['languages', 'pixarmovies', 'instruments'],  // day 67 — Nov 6 (repeat of day 3)
+    ['greekgods', 'trees', 'asiancountries'],  // day 68 — Nov 7 (repeat of day 4)
+    ['mariokart', 'dogbreeds', 'gemstones'],  // day 69 — Nov 8 (repeat of day 5)
+    ['pixarcharacters', 'consoles', 'fortune500'],  // day 70 — Nov 9 (repeat of day 6)
+    ['schoolsubjects', 'flowers', 'shoebrands'],  // day 71 — Nov 10 (repeat of day 7)
+    ['vegetables', 'carbrands', 'usstates'],  // day 72 — Nov 11 (repeat of day 8)
+    ['animals', 'pizzatoppings', 'colors'],  // day 73 — Nov 12 (repeat of day 9)
+    ['sports', 'icecreamflavors', 'dogbreeds'],  // day 74 — Nov 13 (repeat of day 10)
+    ['billiondollarmovies', 'birds', 'cheeses'],  // day 75 — Nov 14 (repeat of day 11)
+    ['superheroes', 'candybars', 'currencies'],  // day 76 — Nov 15 (repeat of day 12)
+    ['disneymovies', 'herbsspices', 'nflteams'],  // day 77 — Nov 16 (repeat of day 13)
+    ['pokemon', 'boardgames', 'europeancountries'],  // day 78 — Nov 17 (repeat of day 14)
+    ['cereals', 'planetsmoons', 'harrypotter'],  // day 79 — Nov 18 (repeat of day 15)
+    ['starwars', 'pastashapes', 'elements'],  // day 80 — Nov 19 (repeat of day 16)
+    ['sodabrands', 'dinosaurs', 'uspresidents'],  // day 81 — Nov 20 (repeat of day 17)
+    ['nintendo', 'cocktails', 'capitals'],  // day 82 — Nov 21 (repeat of day 18)
+    ['fruits', 'fastfood', 'countriesS'],  // day 83 — Nov 22 (repeat of day 19)
+    ['mammals', 'sports', 'colors'],  // day 84 — Nov 23 (repeat of day 20)
+    ['languages', 'pixarmovies', 'instruments'],  // day 85 — Nov 24 (repeat of day 21)
+    ['greekgods', 'trees', 'asiancountries'],  // day 86 — Nov 25 (repeat of day 22)
+    ['mariokart', 'dogbreeds', 'gemstones'],  // day 87 — Nov 26 (repeat of day 23)
+    ['pixarcharacters', 'consoles', 'fortune500'],  // day 88 — Nov 27 (repeat of day 24)
+    ['schoolsubjects', 'flowers', 'shoebrands'],  // day 89 — Nov 28 (repeat of day 25)
+    ['vegetables', 'carbrands', 'usstates'],  // day 90 — Nov 29 (repeat of day 26)
+    ['animals', 'pizzatoppings', 'colors'],  // day 91 — Nov 30 (repeat of day 27)
+    ['sports', 'icecreamflavors', 'dogbreeds'],  // day 92 — Dec 1 (repeat of day 28)
+    ['billiondollarmovies', 'birds', 'cheeses'],  // day 93 — Dec 2 (repeat of day 29)
+    ['superheroes', 'candybars', 'currencies'],  // day 94 — Dec 3 (repeat of day 30)
+    ['disneymovies', 'herbsspices', 'nflteams'],  // day 95 — Dec 4 (repeat of day 31)
+    ['pokemon', 'boardgames', 'europeancountries'],  // day 96 — Dec 5 (repeat of day 32)
+    ['cereals', 'planetsmoons', 'harrypotter'],  // day 97 — Dec 6 (repeat of day 33)
+    ['starwars', 'pastashapes', 'elements'],  // day 98 — Dec 7 (repeat of day 34)
+    ['christmassongs', 'worldcities', 'toys'],          // day 99 — Dec 8
+    ['actors', 'carmodels', 'officesupplies'],          // day 100 — Dec 9
+    ['disneycharacters', 'inventions', 'jewelry'],      // day 101 — Dec 10
   ];
 
   function dayIndex(now = new Date()) {
